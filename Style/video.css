@@ -1,0 +1,66 @@
+
+
+.Video-priview{
+    width: 100%;
+}
+
+.Video-title{
+    margin-top:0;
+}
+
+.Container{
+
+}
+
+.video-info-grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+.profile-picture{
+    width: 40;
+    border-radius: 50px;
+}
+.Thumbnail-row{
+    margin-bottom: 12px;
+    position: relative;
+}
+.Video-title{
+    font-weight:bold;
+    font-size:14px;
+    line-height: 20px;
+
+}
+.Video-Autor,.Video-State{
+    font-size:12px;
+    font-weight: 400;
+    color: rgb(96, 96, 96);
+    
+    
+}
+.Video-Autor{
+    margin-top: 10px;
+
+}
+.container-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    column-gap: 20px;
+    row-gap: 40px;
+}
+
+.time-video{
+    background-color: black;
+    color:white;
+
+    position: absolute;
+    
+    right: 10px;
+    bottom: 10px;
+    font-size: 12px;
+    border-radius: 2px;
+    padding: 4px 4px;
+    font-weight: bold;
+}
+
+
+
